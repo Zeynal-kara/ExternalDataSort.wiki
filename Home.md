@@ -8,7 +8,8 @@ Verinin tümü RAM üzerine yüklenemediğinden N-Way Merge algoritması kullan�
 
 **3) Veri yapısı olarak seçilen çözüm;**
 
-Minimum Heap yapısı kullanılması düşünüldü fakat QuickSort Algoritması arraylar üzerinde hızlı çalıştığından klasik array yapısı kullanıldı. İki array kullanıldı. Bir array verilerin dosyadan yüklenmesi için kullanıldı. İkinci yüklenmiş array ise cpu kullanıp sıralama yapma ve sıralı bir parça olarak dışarıya yazılma işlemi için kullanıldı. Böylece süreklilik sağlandı.
+Minimum Heap yapısı kullanılması düşünüldü fakat QuickSort Algoritması arraylar üzerinde hızlı çalıştığından klasik array yapısı kullanıldı.
+(Heap yapısı için test yapılması planlandı.)
 
 **4) Kaşılaşılan sorunlar**
 

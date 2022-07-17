@@ -18,6 +18,7 @@ Task kullanılarak sürekli okumanın sağlanması ve bu verinin RAM üzerine ak
 **5) Unit Testler**
 
 a) Girdi dosyası ile çıktı dosyasının byte cinsinden kıyaslaması yapılarak eşitliğin kontrol edilmesi,
+
 b) Çıktı dosyasının en başından itibaren her satırın bir sonraki satırdan daha büyük olduğunun kontrol edilmesi,
 
 Test birimleri olarak gerçekleştirilmiştir.
